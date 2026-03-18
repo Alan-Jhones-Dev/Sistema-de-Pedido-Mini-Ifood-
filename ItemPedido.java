@@ -10,22 +10,22 @@ public class ItemPedido {
         this.quantidade = quantidade;
     }
 
-    public int getQuantidade(){
+    public int getQuantidade() {
         return quantidade;
     }
 
-    public Produto getProduto(){
+    public Produto getProduto() {
         return produto;
     }
 
-    public double calcularSubtotal(){
+    public double calcularSubtotal() {
         return produto.getPreco() * quantidade;
     }
 
     @Override
     public String toString() {
         return "Total a pagar{" +
-                "R$" + calcularSubtotal()+
+                "R$" + calcularSubtotal() +
                 '}';
     }
 }

@@ -9,14 +9,15 @@ public class Produto {
         this.preco = preco;
     }
 
-    public String toString(){
-        return "Nome: "+nome+"; Preço:"+preco+";";
+    public String toString() {
+        return "Nome: " + nome + "; Preço:" + preco + ";";
     }
-    public String getNome(){
+
+    public String getNome() {
         return nome;
     }
 
-    public double getPreco(){
+    public double getPreco() {
         return preco;
     }
 }

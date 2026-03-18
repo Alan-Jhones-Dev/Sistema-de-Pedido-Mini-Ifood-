@@ -1,11 +1,7 @@
-
 public static void main(String[] args) {
 
     Scanner teclado = new Scanner(System.in);
-
     SistemaPedido BurgerKing = new SistemaPedido();
-
-
     int opcao = -1;
     int idProduto = 0;
     int idCliente = 0;

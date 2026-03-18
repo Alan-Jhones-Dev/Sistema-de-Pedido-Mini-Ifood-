@@ -5,13 +5,13 @@ public class SistemaPedido {
     private List<Pedido> listaPedido = new ArrayList<>();
     private List<Produto> listaProduto = new ArrayList<>();
 
-    public void cadastrarProduto(Produto produto){
+    public void cadastrarProduto(Produto produto) {
         listaProduto.add(produto);
     }
 
-    public Pedido criarPedido (Cliente cliente){
+    public Pedido criarPedido(Cliente cliente) {
 
-        int id = listaPedido.size()+1;
+        int id = listaPedido.size() + 1;
         Pedido novoPedido = new Pedido(id, cliente);
         listaPedido.add(novoPedido);
 
@@ -33,26 +33,27 @@ public class SistemaPedido {
         return encontrarProduto;
     }
 
-    public  Pedido buscarPorIdPedido(int id){
+    public Pedido buscarPorIdPedido(int id) {
         Pedido encotrarPedido = null;
-        for (Pedido p : listaPedido){
-            if(p.getId() == id){
+        for (Pedido p : listaPedido) {
+            if (p.getId() == id) {
                 encotrarPedido = p;
             }
         }
-        if (encotrarPedido == null){
+        if (encotrarPedido == null) {
             System.out.println("Pedido não foi encontrado!");
         }
 
         return encotrarPedido;
     }
 
-    public void listaProdutos(){
+    public void listaProdutos() {
         System.out.println("Lista de produtos:");
-        for (Produto p:listaProduto){
+        for (Produto p : listaProduto) {
             System.out.println(p);
         }
     }
+
     public void listaPedido() {
         System.out.println("Lista de pedidos:");
         for (Pedido p : listaPedido) {

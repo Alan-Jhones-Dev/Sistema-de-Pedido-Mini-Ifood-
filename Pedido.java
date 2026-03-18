@@ -12,26 +12,24 @@ public class Pedido {
         this.id = id;
         this.cliente = cliente;
         this.fechado = false;
-
     }
-
 
     public String toString() {
-        return "ID: "+id+"; NOME:"+cliente+";";
+        return "ID: " + id + "; NOME:" + cliente + ";";
     }
 
-    public void adicionarItem(Produto produto, int quantidade){
-        if (fechado){
+    public void adicionarItem(Produto produto, int quantidade) {
+        if (fechado) {
             System.out.println("[Pedidos fechados não podem mais adicionar itens!]");
             return;
         }
 
-        if(quantidade <=0){
+        if (quantidade <= 0) {
             System.out.println("Quantidade invalida para reservar");
             return;
         }
 
-        ItemPedido mercadoria  = new ItemPedido(produto, quantidade);
+        ItemPedido mercadoria = new ItemPedido(produto, quantidade);
         itens.add(mercadoria);
         System.out.println("Item adicionado com sucesso!");
     }
@@ -44,12 +42,11 @@ public class Pedido {
         return total;
     }
 
-
-    public void fecharPedido(){
+    public void fecharPedido() {
         this.fechado = true;
     }
 
-    public boolean isFechado(){
+    public boolean isFechado() {
         return fechado;
     }
 
